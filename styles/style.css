@@ -1,0 +1,184 @@
+
+/* Base page styles */
+body {
+    font-family: "Open Sans", Arial, sans-serif;
+    background-color: #F5F2EA;
+    color: #17324D;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #17324D;
+    color: #FFFFFF;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Logo */
+header img {
+    display: block;
+    width: 60px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Navigation */
+nav {
+    background-color: #367A8A;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #E5B567;
+    text-decoration: underline;
+}
+
+/* Main content using CSS Grid */
+main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Content sections */
+section {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(23, 50, 77, 0.1);
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    color: #367A8A;
+}
+
+/* Links */
+a {
+    color: #17324D;
+}
+
+main a:hover,
+main a:focus {
+    color: #367A8A;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #17324D;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #E5B567;
+    color: #17324D;
+}
+
+/* Form elements */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+button {
+    font: inherit;
+    padding: 10px;
+    border: 1px solid #17324D;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #367A8A;
+    color: #FFFFFF;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover,
+button:focus {
+    background-color: #17324D;
+}
+
+/* Footer */
+footer {
+    background-color: #17324D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    }
+}

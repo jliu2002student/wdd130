@@ -1,0 +1,257 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostle Spotlight</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 28px 16px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #e9eeee;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+
+        .spotlight {
+            width: min(100%, 710px);
+            min-height: 548px;
+            padding: 12px 24px 30px;
+            border: 7px solid black;
+            border-radius: 31px;
+            background-image:
+                linear-gradient(
+                    rgba(0, 18, 48, 0.12),
+                    rgba(0, 28, 75, 0.15)
+                ),
+                url("images/christus.webp");
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        h1, h2 {
+            font-weight: 400;
+            margin: 0;
+            text-shadow: 0 1px 3px #123;
+        }
+
+        h1 {
+            font-size: 29px;
+            margin-bottom: 7px;
+        }
+
+        h2 {
+            font-size: 21px;
+            margin: 9px 0 7px;
+        }
+
+        .presidency, .quorum {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px 22px;
+        }
+
+        .presidency {
+            gap: 15px 22px;
+        }
+
+        .apostle {
+            display: block;
+            width: 82px;
+            height: 82px;
+            padding: 5px;
+            border: 6px solid white;
+            border-radius: 50%;
+            background: white;
+            object-fit: cover;
+            transition:
+                border-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .presidency .apostle {
+            width: 110px;
+            height: 110px;
+        }
+
+        /* Make President Oaks's circle larger */
+        .presidency .apostle.oaks {
+            width: 130px;
+            height: 130px;
+        }
+
+        /* Change the outline color when hovering */
+        .apostle:hover {
+            border-color: #f4d35e;
+            transform: scale(1.08);
+            box-shadow: 0 0 0 3px rgba(244, 211, 94, 0.45);
+        }
+
+        .apostle:focus-visible {
+            outline: 3px solid #f4d35e;
+            outline-offset: 4px;
+        }
+
+        /* Adjust the design for small screens */
+        @media (max-width: 520px) {
+            body {
+                padding: 12px 8px;
+            }
+
+            .spotlight {
+                padding: 15px 12px 24px;
+                border-width: 5px;
+                border-radius: 24px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+
+            .presidency {
+                gap: 12px;
+            }
+
+            .presidency .apostle {
+                width: 88px;
+                height: 88px;
+            }
+
+            /* Keep Oaks's circle larger on mobile */
+            .presidency .apostle.oaks {
+                width: 100px;
+                height: 100px;
+            }
+
+            .quorum {
+                gap: 12px;
+            }
+
+            .apostle {
+                width: 70px;
+                height: 70px;
+                border-width: 5px;
+                padding: 3px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="spotlight">
+
+        <h1>First Presidency</h1>
+
+    
+<section class="presidency" aria-label="First Presidency">
+
+    <!-- President Henry B. Eyring: left -->
+    <img class="apostle"
+         src="images/eyring.webp"
+         alt="President Henry B. Eyring"
+         tabindex="0">
+
+    <!-- President Dallin H. Oaks: middle and larger -->
+    <img class="apostle oaks"
+         src="images/oaks.webp"
+         alt="President Dallin H. Oaks"
+         tabindex="0">
+
+    <!-- President Dieter F. Uchtdorf: right -->
+    <img class="apostle"
+         src="images/uchtdorf.webp"
+         alt="President Dieter F. Uchtdorf"
+         tabindex="0">
+
+</section>
+
+        <h2>Quorum of the Twelve Apostles</h2>
+
+        <section class="quorum"
+                 aria-label="Quorum of the Twelve Apostles">
+
+            <img class="apostle"
+                 src="images/gilbert.webp"
+                 alt="Elder Clark G. Gilbert"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/bednar.webp"
+                 alt="Elder David A. Bednar"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/cook.webp"
+                 alt="Elder Quentin L. Cook"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/christofferson.webp"
+                 alt="Elder D. Todd Christofferson"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/anderson.webp"
+                 alt="Elder Neil L. Andersen"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/rasband.webp"
+                 alt="Elder Ronald A. Rasband"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/stevenson.webp"
+                 alt="Elder Gary E. Stevenson"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/renlund.webp"
+                 alt="Elder Dale G. Renlund"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/gong.webp"
+                 alt="Elder Gerrit W. Gong"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/soares.webp"
+                 alt="Elder Ulisses Soares"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/kearon.webp"
+                 alt="Elder Patrick Kearon"
+                 tabindex="0">
+
+            <img class="apostle"
+                 src="images/causse.webp"
+                 alt="Elder Gérald Caussé"
+                 tabindex="0">
+
+        </section>
+
+    </main>
+</body>
+</html>
+```
